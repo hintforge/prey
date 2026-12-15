@@ -23,4 +23,4 @@ Organized by what the setting affects. Exact in-game menu tab names were not con
 - Difficulty and gameplay options include Story Mode and Survival Mode (added in patch 1.06). Survival adds weapon jamming. Weapon degradation and suit damage options change what Repair I does. Difficulty does not affect achievements. Oxygen and bleeding hazards are described only in an unread search snippet.
   _source: P1 research (prey_p1.result.md) 2026-10-19, P1[12] Steam news, P1[20], P1[11], P1[2] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
-A second Reddit title search for settings tips (motion blur, FOV) was refused by the permission system in the research run, so Reddit coverage of settings is missing.
+A second Reddit title search for settings tips (motion blur, FOV) could not be run during research, so Reddit coverage of settings is missing.
