@@ -5,8 +5,8 @@
 
 Keyword → file mapping ("if the player says 'voice lock' or 'Danielle Sho samples' → `voice_lock_gathering_echoes.md`"). Each file: short overview → hint ladder (Lvl 1 / Lvl 2 / Lvl 3) → known examples → sources.
 
-| File | Keywords | Zone(s) |
-|---|---|---|
+| File | Keywords | Zone(s) | tier |
+|---|---|---|---|
 | [`voice_lock_gathering_echoes.md`](voice_lock_gathering_echoes.md) | voice lock, Danielle Sho, voice samples, Deep Storage door, Gathering Echoes | ARB, CRQ | progression |
 | [`calvino_workshop_stash.md`](calvino_workshop_stash.md) | Calvino, workshop, tumbler, secret panel, Coffee Break | HWL | progression |
 | [`makeup_exam.md`](makeup_exam.md) | Makeup Exam, Simulation Lab, tests A-C | NMD | progression |
